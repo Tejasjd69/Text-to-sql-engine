@@ -149,30 +149,9 @@ The web interface will open at `http://localhost:8501`
  
 START → list_tables → get_schema → generate_sql → run_query → generate_response → END
 
----
-
-### 🧱 Technologies Used
 
 
 
-| Technology | Description | Link |
-|------------|-------------|------|
-| **LangChain** | Framework for building LLM-driven applications | [LangChain](https://python.langchain.com) |
-| **LangGraph** | Node-based agent orchestration for LLM workflows | [LangGraph](https://github.com/langchain-ai/langgraph) |
-| **Ollama** | Local LLM inference engine | [Ollama](https://ollama.ai) |
-| **CodeGemma 7B (Q4_K_S)** | Quantized instruction-tuned model for code understanding | [Gemma Models](https://ai.google.dev/gemma) |
-| **SQLite** | Lightweight relational database for structured data | [SQLite](https://sqlite.org) |
-| **FastAPI** | High-performance API framework for Python | [FastAPI](https://fastapi.tiangolo.com) |
-| **Streamlit** | Web framework for building interactive data apps | [Streamlit](https://streamlit.io) |
-| **Pydantic** | Data validation using Python type annotations | [pydantic.dev](https://pydantic.dev/) |
-
-## 🤝 Contributing
-
-Contributions to this project are welcome! If you have ideas for improvements, bug fixes, or new features, feel free to open an issue or submit a pull request.
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
